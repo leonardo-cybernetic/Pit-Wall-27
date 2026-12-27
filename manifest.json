@@ -1,0 +1,18 @@
+{
+  "name": "Pit Wall 27",
+  "short_name": "PitWall27",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1e222b",
+  "theme_color": "#e02828",
+  "description": "Gestisci il muretto box e porta il tuo team alla vittoria in Pit Wall 27.",
+  "icons": [
+    {
+      "src": "1798408966975.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
